@@ -1,0 +1,14 @@
+C:\Projetos\PrimeiroProjeto\Exercicio_1\bin\Debug\net8.0\Exercicio_1.exe
+C:\Projetos\PrimeiroProjeto\Exercicio_1\bin\Debug\net8.0\Exercicio_1.deps.json
+C:\Projetos\PrimeiroProjeto\Exercicio_1\bin\Debug\net8.0\Exercicio_1.runtimeconfig.json
+C:\Projetos\PrimeiroProjeto\Exercicio_1\bin\Debug\net8.0\Exercicio_1.dll
+C:\Projetos\PrimeiroProjeto\Exercicio_1\bin\Debug\net8.0\Exercicio_1.pdb
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.AssemblyInfoInputs.cache
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.AssemblyInfo.cs
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.csproj.CoreCompileInputs.cache
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.dll
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\refint\Exercicio_1.dll
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.pdb
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\Exercicio_1.genruntimeconfig.cache
+C:\Projetos\PrimeiroProjeto\Exercicio_1\obj\Debug\net8.0\ref\Exercicio_1.dll
